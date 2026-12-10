@@ -1,0 +1,7 @@
+# Ignore the local Meshtastic firmware checkout
+firmware/
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
